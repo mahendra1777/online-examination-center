@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination Center - Home</title>
+    <style>
+        /* General Styles */
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+        h1, h2 { color: #0056b3; }
+        .btn { display: inline-block; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; cursor: pointer; border: none; text-align: center; }
+        .primary-btn { background-color: #007bff; color: #fff; }
+
+        /* Header & Nav */
+        header { background-color: #fff; padding: 15px 0; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }
+        header .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #0056b3; text-decoration: none; }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; }
+        nav a { text-decoration: none; color: #555; font-weight: bold; padding: 10px; }
+        .dropdown { position: relative; display: inline-block; }
+        .dropdown-content { display: none; position: absolute; background-color: #f9f9f9; min-width: 160px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 1; border-radius: 5px; top: 100%; left: 0; margin-top: 5px; }
+        .dropdown-content a { color: black; padding: 12px 16px; text-decoration: none; display: block; }
+        .dropdown-content a:hover { background-color: #ddd; }
+        .dropdown:hover .dropdown-content { display: block; }
+
+        /* Hero Section */
+        .hero { background-color: #e9ecef; text-align: center; padding: 80px 20px; margin-bottom: 40px; border-radius: 8px; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 20px; color: #555; }
+
+        /* CSD Section */
+        .csd-info { background-color: #fff; padding: 30px; margin-bottom: 40px; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); }
+        .csd-info h2 { text-align: center; margin-bottom: 20px; }
+        .csd-info h3 { margin-top: 30px; border-bottom: 2px solid #e9ecef; padding-bottom: 5px; }
+        .csd-info ul { list-style: disc; padding-left: 20px; }
+        .csd-info li { margin-bottom: 10px; }
+
+        /* Footer */
+        footer { text-align: center; padding: 20px 0; background-color: #333; color: #f4f4f4; margin-top: 100px; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">Online Examination Center</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="login.html">Login</a>
+                    <div class="dropdown-content">
+                        <a href="login.html">Student Login</a>
+                        <a href="login.html">Teacher Login</a>
+                    </div>
+                </li>
+                <li><a href="registration.html">Register</a></li>
+                <li><a href="test.html">Take a Test</a></li>
+                <li><a href="results.html">Results</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Welcome to the Online Examination Center</h1>
+                <p>Your platform for taking tests and viewing your academic results.</p>
+                <a href="test.html" class="btn primary-btn">Take a Test</a>
+            </div>
+        </section>
+
+        <section class="csd-info container">
+            <h2>CSD Vision and Mission</h2>
+            
+            <h3>CSD Vision</h3>
+            <p>To become a pioneer in providing high quality education and research in the area of computer science and engineering.</p>
+
+            <h3>CSD Mission</h3>
+            <ul>
+                <li>Enrich society and advance computer science and engineering by preparing graduates with the knowledge, ability, and skill to become innovators and leaders who are able to contribute to the aspirations of the country and society.</li>
+                <li>Benefit humanity through research, creativity, problem solving, and application development.</li>
+                <li>Share knowledge and expertise to benefit the country, the region, and beyond while inspiring people to engage in computing fields.</li>
+            </ul>
+
+            <h3>CSD Program Educational Objectives (PEOs)</h3>
+            <ul>
+                <li><strong>PEO1:</strong> Be employed as a practicing engineer in fields such as design, development, testing and research or undertake higher studies.</li>
+                <li><strong>PEO2:</strong> Engage in lifelong self-directed learning, a capacity that is vital for success in today’s global and rapidly changing engineering environment.</li>
+                <li><strong>PEO3:</strong> Create new methods/processes to meet the society needs with their knowledge.</li>
+                <li><strong>PEO4:</strong> Conduct themselves as ethical and responsible professionals with good communication skills and demonstrate leadership skills.</li>
+            </ul>
+            
+            <h3>CSD Program Outcomes (POs)</h3>
+            <ul>
+                <li><strong>Engineering Knowledge:</strong> Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.</li>
+                <li><strong>Problem Analysis:</strong> Identify, formulate, review research literature, and analyze complex engineering problems.</li>
+                <li><strong>Design/Development of Solutions:</strong> Design solutions for complex engineering problems.</li>
+                <li><strong>Conduct Investigations of Complex Problems:</strong> Use research-based knowledge.</li>
+                <li><strong>Modern Tool Usage:</strong> Create, select, and apply appropriate techniques.</li>
+                <li><strong>The Engineer and Society:</strong> Apply reasoning informed by the contextual knowledge.</li>
+                <li><strong>Environment and Sustainability:</strong> Understand the impact of professional engineering solutions.</li>
+                <li><strong>Ethics:</strong> Apply ethical principles and commit to professional ethics.</li>
+                <li><strong>Individual and Team Work:</strong> Function effectively as an individual and as a member or leader in teams.</li>
+                <li><strong>Communication:</strong> Communicate effectively on complex engineering activities.</li>
+                <li><strong>Project Management and Finance:</strong> Demonstrate knowledge and understanding of engineering and management principles.</li>
+                <li><strong>Life-long Learning:</strong> Recognize the need for, and have the preparation and ability to engage in lifelong learning.</li>
+            </ul>
+
+            <h3>CSD Program Specific Outcomes (PSOs)</h3>
+            <ul>
+                <li><strong>PSO1:</strong> Apply mathematical foundations, algorithmic principles, and theoretical computer science in the modeling and design of computer-based systems.</li>
+                <li><strong>PSO2:</strong> Demonstrate understanding of the principles and working of hardware and software aspects of computer systems.</li>
+                <li><strong>PSO3:</strong> Use knowledge in various domains to identify research gaps and hence provide solutions to new ideas and innovations.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Online Examination Center. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
